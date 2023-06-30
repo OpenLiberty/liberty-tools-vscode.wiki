@@ -1,0 +1,4 @@
+# Version 23.0.6
+|Issue|Workaround|
+|--|--|
+|VSCode sometimes defaults to using bash shell and on Windows this will cause Liberty Start and other Liberty Dashboard actions to fail: ![Liberty dev mode command not found](https://user-images.githubusercontent.com/31104727/242415214-a4f82b2d-3cf3-4e97-a5bc-172efa4879db.png)|Remove the following setting from [settings.json](https://code.visualstudio.com/docs/getstarted/settings#_settingsjson): `"terminal.integrated.shell.windows": "[path to bash shell]"`. This will enable the terminals in VS Code to run with Windows PowerShell and allow the Liberty Dashboard actions to run.|
