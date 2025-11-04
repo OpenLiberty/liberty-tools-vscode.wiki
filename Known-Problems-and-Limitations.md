@@ -1,3 +1,8 @@
+# Version 25.0.9 and older
+|Problem/Limitation|Workaround|
+|--|--|
+|The Liberty Tools extension does not activate when the **Language Support for Java(TM) by Red Hat** extension `Server Launch Mode` is set to `Lightweight`.|Set `java.server.launchMode` to `Hybrid` or `Standard` in `settings.json` or the `Settings UI` in VS Code.|
+|The Liberty Tools extension does not activate when a project has multiple build tool configurations, such as Maven and Gradle.|Select `Maven` or `Gradle` as the preferred build tool for the project when presented with a notification from the **Language Support for Java(TM) by Red Hat** extension.|
 # Version 24.0.12 and older
 |Problem/Limitation|Workaround|
 |--|--|
